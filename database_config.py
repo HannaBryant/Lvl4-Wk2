@@ -14,4 +14,4 @@ def get_connection():
         port=os.getenv("DB_PORT")
     )
     
-return conn 
+    return conn
